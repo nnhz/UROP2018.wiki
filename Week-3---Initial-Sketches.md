@@ -16,8 +16,8 @@
 
 # Sketches - see PDF
 
-# Possible ways to reduce the number of switches used
-* If radio transceivers are OFF when sensors are on, a MUX can be used. This will cut down 1 monitoring circuit and 1 switch (sketch in PDF doc)
+# To reduce hardware
+* If radio transceivers are OFF when sensors are on, a MUX can be used. This will cut down 1 monitoring circuit and 1 switch (See PDF)
 
 # Microprocessor selection
 
