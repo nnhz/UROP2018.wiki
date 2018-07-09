@@ -20,11 +20,12 @@
 * If radio transceivers are OFF when sensors are on, a MUX can be used. This will cut down 1 monitoring circuit and 1 switch (sketch in PDF doc)
 
 # Microprocessor selection
-	                  STM32L               TI MSP430                 ATMEL SAMD21
-* Peripherals	            All have SPI, I2C, UART, digital and analogue inputs
-* Maximum fCLK             32 MHz               16 MHz	                  48 MHz
-* Active mode 	        214 µA/MHz               ≈100 µA/MHz	             ?
-* Sleep mode(with RTC)	  0.9 µA               0.25 µA                   4.06 µA
-                      (“standby mode”)         (“LPM3.5”)	      (“standby mode”)
-* Wakeup time	           50 µs	         250 µs	                   19.6 µs
+
+|  | STM32L | TI MSP430 | ATMEL SAMD21 |
+| --- | --- | --- | --- |
+| Peripherals | All have SPI, |I2C, UART, digital |and analogue inputs |
+| Maximum fCLK | 32 MHz | 16 MHz | 48 MHz |
+| Active mode | 214 µA/MHz | ≈100 µA/MHz | ? |
+| Sleep mode(with RTC) | 0.9 µA (“standby mode”) | 0.25 µA (“LPM3.5”) | 4.06 µA (“standby mode”) |
+| Wakeup time | 50 µs | 250 µs | 19.6 µs |
  
