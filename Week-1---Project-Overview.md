@@ -15,7 +15,7 @@
 * Coin-cell power 
 
 # System diagram 
-(insert two diagrams)
+(See PDF)
 * Sensing: I2C, SPI, UART, Digital pins, Analogue pins
     * I2C: SCL, SDA
     * SPI: MISO, MOSI, SCK, SS
@@ -36,8 +36,7 @@
     * Eg: from EH sources, and the energy is stored in rechargeable batteries
     * Ec: sensors, microprocessor, radio transceivers, actuation components and monitoring circuits
 * Current sensing
-    * As most components are powered with either 5V or 3.3V, a current sensing mechanism is needed to obtain the power consumption
-    (insert diagram)
+    * As most components are powered with either 5V or 3.3V, a current sensing mechanism is needed to obtain the power consumption (See PDF)
 
 
 
