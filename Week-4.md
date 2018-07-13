@@ -14,5 +14,4 @@ See PDF
 | 2 | 3 | 3 | 13 | 10 | Total |
 * digital pins are mostly for controlling load switches; analogue pins are all for ADC of MCU
 
-* MCU
  
