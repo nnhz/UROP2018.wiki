@@ -12,7 +12,7 @@ See PDF
 |   |   | 1 |   |   | Configuration header |
 |   |   |   | 2 | 3 | Power unit |
 | 2 | 3 | 3 | 13 | 10 | Total |
-* digital pins are mostly for controlling load switches; analogue pins are all input to ADCs of MCU
+* digital pins are mostly for controlling load switches; analogue pins are all for ADC of MCU
 
 * MCU
  
