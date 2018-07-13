@@ -1,3 +1,6 @@
+# Updated sketch summary
+See PDF
+
 # Pin requirements
 | SPI | I2C | UART | Digital | Analogue | Notes |
 | --- | --- | --- | --- | --- | --- |
